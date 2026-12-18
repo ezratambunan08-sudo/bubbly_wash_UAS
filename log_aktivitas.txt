@@ -1,0 +1,5 @@
+2026-09-02 17:11:50 LOGIN_GAGAL username=ezra
+2026-09-02 17:12:13 LOGIN_BERHASIL username=ezra
+2026-09-02 17:45:13 REGISTRASI_BERHASIL username=ezra role=User
+2026-09-02 17:46:52 LOGIN_BERHASIL_DB username=ezra role=User
+2026-09-02 17:54:00 LOGIN_BERHASIL_DAO username=ezra role=User
